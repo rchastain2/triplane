@@ -3708,7 +3708,7 @@ int main(int argc, char *argv[]) {
 
     loading_text("\nData loading started.");
     load_up();
-
+    do_all();
 
 
     if (loading_texts) {
@@ -3765,7 +3765,7 @@ int main(int argc, char *argv[]) {
         getch();
 
 
-    loading_text("Loading roster.");
+    loading_text("\nLoading roster.");
     load_roster();
 
     loading_text("\nInitializing VGA and starting game.");
